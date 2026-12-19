@@ -34,18 +34,18 @@ Si vous voulez tout de même télécharger la traduction non finie (ce que je ne
 
 1. Pour cela, télécharger [Deltranslate](https://gamejolt.com/games/deltranslate-project/979712) (la version **Deltranslate Project Chapters 1-5 (Installer)** de préférence pour plus de faciliter), appuyez sur Download
 
-![image.png](image.png)
+<h1><img src="Image pour le README\image.png" alt="mamamia"></h1>
 
 1. Lancez ensuite l’application, appuyez sur Next, Next et encore Next puis Install, attendez un peu… et c’est bon (normalement) !!!
 2. Et pour finir, dans la barre dans votre navigateur en haut, entrez : C:\Program Files (x86)\Steam\steamapps\common\DELTARUNE, c’est là où se trouve votre jeu (normalement)
 
-![image.png](image%201.png)
+<h1><img src="Image pour le README\image 1.png" alt="mamamia"></h1>
 
 (je vous recommande de plutôt Copier votre dossier DELTARUNE et de le Coller à un autre endroit pour ne pas à le ré-installer H24)
 
 1. Télécharger le dépot Github : Appuyez sur **Code** puis **Download ZIP et dézipper le .zip**
 
-![image.png](image%202.png)
+<h1><img src="Image pour le README\image 2.png" alt="mamamia"></h1>
 
 1. Et pour finir, Copier le fichier lang du .zip que vous avez dézippez et Coller le dans votre Dossier DELTARUNE à la place du dossier lang actuelle
 
