@@ -79,7 +79,7 @@ Fait juste une demande dans la section [Issues (Problèmes en Français)](https:
 ### Cette traduction utilise-t’elle de L’IA Générative et est-t'elle Vibecoder ?
 
 La traduction Française utilise de l'IA Générative mais **NON**
-# JE L'UTILISE SEULEMENT POUR LE TEXTES, PAS LES TEXTURES, AUDIO ET AUTRES ET JE NE L'UTILISERAI JAMAIS POUR LES TEXTURES
+# JE L'UTILISE SEULEMENT POUR LES TEXTES, PAS LES TEXTURES, AUDIO ET AUTRES ET JE NE L'UTILISERAI JAMAIS POUR LES TEXTURES
 Je n'utilise pas d'ia comme Claude, Gemini ou ChatGPT, j'utilise DeepL qui est un site fait pour traduire des mots, phrases dans diffèrentes langues comme Google Traduction
 MAIS ATTENTION, JE NE LAISSE PAS DEEPL BÊTEMENT TRADUIRE CE QUE JE LUI DEMANDE, JE REGARDE TOUJOURS SI LE MOT OU LA PHRASE QUE JE TRADUIT NE CHANGE PAS COMPLÈTEMENT EN FRANCAIS, JE COMPRENDS QUAND MÊME CE QU'IL TRADUIT
 ET PUIS OUI, JE TEST À CHAQUE NOUVEAU CHANGEMENT LES TEXTES
