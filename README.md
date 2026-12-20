@@ -105,7 +105,7 @@ Je tiens d’abord à remercier l’équipe de [DELTARUNE FR](https://deltarune-
 Ensuite, un Grand Merci à [Deltranslate](https://gamejolt.com/games/deltranslate-project/979712) et à tout les personnes qui ont travailler dessus pour me faciliter grandement cette traduction !
 
 Merci au site de la Traduction Russe de Deltarune par l’équipe **[Cozy Inn](https://deltaruna.ru/)**
-Leur Site est tellement bien qui m’a donné envie de faire pareil ! (oui, c’est la seul raison)
+Leur Site est tellement bien qui m’a inspirée ! (oui, c’est la seul raison)
 
 Merci à l’ancien dépot de [DELTARUNE FR](https://github.com/Furbaka/DeltaRuneFR) dont je me suis inspirée pour ce README (LISEZ-MOI EN FRANCAIS ET OUI, IL Y A DES REFS DE L’ANCIEN DR FR DANS CE DEPOT)
 
