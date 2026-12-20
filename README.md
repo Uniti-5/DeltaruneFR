@@ -76,13 +76,23 @@ Svp veiller respecter mon choix Merci :3 !!!**
 …Et bien, la traduction parfaite n’existe pas mais je peux accepter, dit moi juste ce que vous ne trouvez pas bon, j’y réfléchie et en fonction du mot ou de la phrase, je peux le changer !
 Fait juste une demande dans la section [Issues (Problèmes en Français)](https://github.com/Uniti-5/Deltarune-French-Translation/issues)
 
-### Cette traduction utilise-t’elle de L’IA Générative ?
+### Cette traduction utilise-t’elle de L’IA Générative et est-t'elle Vibecoder ?
 
-**Nope**
+La traduction Française utilise de l'IA Générative mais **NON**
+# JE L'UTILISE SEULEMENT POUR LE TEXTES, PAS LES TEXTURES, AUDIO ET AUTRES ET JE NE L'UTILISERAI JAMAIS POUR LES TEXTURES
+Je n'utilise pas d'ia comme Claude, Gemini ou ChatGPT, j'utilise DeepL qui est un site fait pour traduire des mots, phrases dans diffèrentes langues comme Google Traduction
+MAIS ATTENTION, JE NE LAISSE PAS DEEPL BÊTEMENT TRADUIRE CE QUE JE LUI DEMANDE, JE REGARDE TOUJOURS SI LE MOT OU LA PHRASE QUE JE TRADUIT NE CHANGE PAS COMPLÈTEMENT EN FRANCAIS, JE COMPRENDS QUAND MÊME CE QU'IL TRADUIT
+ET PUIS OUI, JE TEST À CHAQUE NOUVEAU CHANGEMENT LES TEXTES
+
+Donc l'ia est juste un outil dans cette traduction
+J'utilise d'ailleurs beaucoup moins DeepL depuis ses derniers temps
+Et non, cette traduction n'est pas vibecoder car je regarde toujours si le textes traduits veut dire la même chose que l'original et je test à chaque nouveau changement
+
+Ce projet reste quand même 99% humain
 
 ### Les questions de la FAQ ressemble beaucoup à celle de DELTARUNE FR je trouve
 
-AHH AHH AHH OUAIS OUAIS EUUUUHHHH LA- LA MER EST TRES BELLE AUJOURD’HUI, N- N’EST-CE PAS ? **JE N’IGNORE PAS DU TOUT LA QUESTION !!!**
+# AHH AHH AHH OUAIS OUAIS EUUUUHHHH LA- LA MER EST TRES BELLE AUJOURD’HUI, N- N’EST-CE PAS ? **JE N’IGNORE PAS DU TOUT LA QUESTION !!!**
 
 ### **Quel est le meilleur parfum de glace ?**
 
